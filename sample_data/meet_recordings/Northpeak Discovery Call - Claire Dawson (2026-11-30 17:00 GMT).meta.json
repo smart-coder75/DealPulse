@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Northpeak Discovery Call - Claire Dawson",
+  "start_time": "2026-11-30T17:00:00Z",
+  "end_time": "2026-11-30T17:25:00Z",
+  "organizer": {
+    "name": "Anika Rao",
+    "email": "anika.rao@northpeak-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Anika Rao",
+      "email": "anika.rao@northpeak-demo.com"
+    },
+    {
+      "name": "Claire Dawson",
+      "email": "claire.dawson@example.com"
+    }
+  ],
+  "calendar_event_id": "evte47af2ad3c58",
+  "meet_code": "bqy-1414-ins"
+}

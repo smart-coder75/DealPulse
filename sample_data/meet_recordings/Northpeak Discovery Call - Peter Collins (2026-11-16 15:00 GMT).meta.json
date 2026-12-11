@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Northpeak Discovery Call - Peter Collins",
+  "start_time": "2026-11-16T15:00:00Z",
+  "end_time": "2026-11-16T15:29:00Z",
+  "organizer": {
+    "name": "Jake Morrison",
+    "email": "jake.morrison@northpeak-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Jake Morrison",
+      "email": "jake.morrison@northpeak-demo.com"
+    },
+    {
+      "name": "Peter Collins",
+      "email": "peter.collins@gmail.com"
+    }
+  ],
+  "calendar_event_id": "evt587be4d2a8e3",
+  "meet_code": "htx-02ba-jmt"
+}

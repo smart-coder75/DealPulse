@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Northpeak Discovery Call - Henry Shaw",
+  "start_time": "2026-12-10T16:00:00Z",
+  "end_time": "2026-12-10T16:24:00Z",
+  "organizer": {
+    "name": "Laura Hayes",
+    "email": "laura.hayes@northpeak-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Laura Hayes",
+      "email": "laura.hayes@northpeak-demo.com"
+    },
+    {
+      "name": "Henry Shaw",
+      "email": "henry.shaw@example.com"
+    }
+  ],
+  "calendar_event_id": "evt4fbe3a605b4b",
+  "meet_code": "dta-5394-inq"
+}

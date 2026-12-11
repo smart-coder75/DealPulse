@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Northpeak Discovery Call - Scott Palmer",
+  "start_time": "2026-11-24T14:00:00Z",
+  "end_time": "2026-11-24T14:30:00Z",
+  "organizer": {
+    "name": "Steven Cho",
+    "email": "steven.cho@northpeak-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Steven Cho",
+      "email": "steven.cho@northpeak-demo.com"
+    },
+    {
+      "name": "Scott Palmer",
+      "email": "scott.palmer@example.com"
+    }
+  ],
+  "calendar_event_id": "evt9dd46af1dfdc",
+  "meet_code": "fwz-71fe-hlv"
+}

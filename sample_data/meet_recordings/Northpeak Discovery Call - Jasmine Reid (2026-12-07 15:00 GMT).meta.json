@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Northpeak Discovery Call - Jasmine Reid",
+  "start_time": "2026-12-07T15:00:00Z",
+  "end_time": "2026-12-07T15:26:00Z",
+  "organizer": {
+    "name": "Jake Morrison",
+    "email": "jake.morrison@northpeak-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Jake Morrison",
+      "email": "jake.morrison@northpeak-demo.com"
+    },
+    {
+      "name": "Jasmine Reid",
+      "email": "jasmine.reid@example.com"
+    }
+  ],
+  "calendar_event_id": "evt4401730365f0",
+  "meet_code": "asy-9d0d-flu"
+}

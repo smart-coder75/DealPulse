@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Northpeak Discovery Call - Jordan Ellis",
+  "start_time": "2026-11-19T15:00:00Z",
+  "end_time": "2026-11-19T15:34:00Z",
+  "organizer": {
+    "name": "Jake Morrison",
+    "email": "jake.morrison@northpeak-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Jake Morrison",
+      "email": "jake.morrison@northpeak-demo.com"
+    },
+    {
+      "name": "Jordan Ellis",
+      "email": "jordan.ellis@example.com"
+    }
+  ],
+  "calendar_event_id": "evt741d5896303b",
+  "meet_code": "ctc-4beb-fmq"
+}

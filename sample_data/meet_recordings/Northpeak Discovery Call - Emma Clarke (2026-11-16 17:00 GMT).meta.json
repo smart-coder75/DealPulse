@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Northpeak Discovery Call - Emma Clarke",
+  "start_time": "2026-11-16T17:00:00Z",
+  "end_time": "2026-11-16T17:44:00Z",
+  "organizer": {
+    "name": "Laura Hayes",
+    "email": "laura.hayes@northpeak-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Laura Hayes",
+      "email": "laura.hayes@northpeak-demo.com"
+    },
+    {
+      "name": "Emma Clarke",
+      "email": "emma.clarke@example.com"
+    }
+  ],
+  "calendar_event_id": "evt8ff79c0e8fe9",
+  "meet_code": "dpx-511e-fnr"
+}

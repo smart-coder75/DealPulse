@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Northpeak Follow-up Call - Emma Clarke",
+  "start_time": "2026-11-23T15:00:00Z",
+  "end_time": "2026-11-23T15:48:00Z",
+  "organizer": {
+    "name": "Laura Hayes",
+    "email": "laura.hayes@northpeak-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Laura Hayes",
+      "email": "laura.hayes@northpeak-demo.com"
+    },
+    {
+      "name": "Emma Clarke",
+      "email": "emma.clarke@example.com"
+    }
+  ],
+  "calendar_event_id": "evt50ba5402f61c",
+  "meet_code": "bqz-aa79-hmt"
+}

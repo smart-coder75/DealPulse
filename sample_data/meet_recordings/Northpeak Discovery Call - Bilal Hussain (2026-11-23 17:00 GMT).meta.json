@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Northpeak Discovery Call - Bilal Hussain",
+  "start_time": "2026-11-23T17:00:00Z",
+  "end_time": "2026-11-23T17:31:00Z",
+  "organizer": {
+    "name": "Anika Rao",
+    "email": "anika.rao@northpeak-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Anika Rao",
+      "email": "anika.rao@northpeak-demo.com"
+    },
+    {
+      "name": "Bilal Hussain",
+      "email": "bilal.hussain@example.com"
+    }
+  ],
+  "calendar_event_id": "evtdfd76640dbcb",
+  "meet_code": "dpc-e244-fps"
+}

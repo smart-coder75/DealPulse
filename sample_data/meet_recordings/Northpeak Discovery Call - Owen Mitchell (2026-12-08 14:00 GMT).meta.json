@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Northpeak Discovery Call - Owen Mitchell",
+  "start_time": "2026-12-08T14:00:00Z",
+  "end_time": "2026-12-08T14:34:00Z",
+  "organizer": {
+    "name": "Anika Rao",
+    "email": "anika.rao@northpeak-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Anika Rao",
+      "email": "anika.rao@northpeak-demo.com"
+    },
+    {
+      "name": "Owen Mitchell",
+      "email": "owen.mitchell@example.com"
+    }
+  ],
+  "calendar_event_id": "evt93857a5f0730",
+  "meet_code": "jtz-a861-epu"
+}

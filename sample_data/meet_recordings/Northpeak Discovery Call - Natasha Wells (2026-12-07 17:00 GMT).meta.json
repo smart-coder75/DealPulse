@@ -1,0 +1,21 @@
+{
+  "meeting_title": "Northpeak Discovery Call - Natasha Wells",
+  "start_time": "2026-12-07T17:00:00Z",
+  "end_time": "2026-12-07T17:25:00Z",
+  "organizer": {
+    "name": "Laura Hayes",
+    "email": "laura.hayes@northpeak-demo.com"
+  },
+  "attendees": [
+    {
+      "name": "Laura Hayes",
+      "email": "laura.hayes@northpeak-demo.com"
+    },
+    {
+      "name": "Natasha Wells",
+      "email": "natasha.wells@example.com"
+    }
+  ],
+  "calendar_event_id": "evt5910516d8c94",
+  "meet_code": "gqz-6b7e-dlv"
+}
